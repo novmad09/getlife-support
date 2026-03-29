@@ -67,7 +67,7 @@
     }
     .feature-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      grid-template-columns: repeat(4, 1fr);
       gap: 40px;
       justify-items: center;
     }
@@ -185,7 +185,10 @@
       .hero h1 { font-size: 32px; }
       .hero p { font-size: 16px; }
       .features h2 { font-size: 26px; }
-      .feature-card .phone { width: 160px; }
+      .feature-grid { grid-template-columns: repeat(4, 1fr); gap: 12px; }
+      .feature-card .phone { width: 100%; }
+      .feature-card h3 { font-size: 14px; }
+      .feature-card p { font-size: 11px; }
     }
   </style>
 </head>
@@ -196,7 +199,7 @@
     <img src="logo.png" alt="겟생 로고" class="logo">
     <h1>겟생</h1>
     <p>목표를 정하고, 집중하고, 매일 꾸준히.<br>나를 성장시키는 습관 관리 앱.</p>
-    <a href="https://apps.apple.com/app/id6743942829" class="app-store-btn">App Store에서 다운로드</a>
+    <a href="https://apps.apple.com/kr/app/%EA%B2%9F%EC%83%9D/id6761234022" class="app-store-btn">App Store에서 다운로드</a>
   </section>
 
   <!-- Features -->
